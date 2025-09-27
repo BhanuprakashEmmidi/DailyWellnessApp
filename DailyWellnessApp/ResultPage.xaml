@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DailyWellnessApp.ResultPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Wellness Result">
+
+    <VerticalStackLayout Padding="20" Spacing="16">
+        <Label Text="Wellness Score" FontSize="20" HorizontalOptions="Center"/>
+        <Label x:Name="ScoreLabel" FontSize="48" HorizontalOptions="Center" TextColor="#2E86AB"/>
+        <Label x:Name="StatusLabel" FontSize="22" HorizontalOptions="Center"/>
+
+        <BoxView HeightRequest="1" Color="#DDD" />
+
+        <Label Text="Details" FontAttributes="Bold"/>
+        <Label x:Name="DetailsLabel" LineBreakMode="WordWrap"/>
+
+        <HorizontalStackLayout Spacing="12" HorizontalOptions="Center">
+            <Button Text="Recommendations →" Clicked="OnRecommendationsClicked" BackgroundColor="#28A745" TextColor="White" />
+            <Button Text="← Back to Inputs" Clicked="OnBackToInputsClicked" BackgroundColor="#6C757D" TextColor="White" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
